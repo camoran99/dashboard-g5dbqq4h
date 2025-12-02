@@ -5,7 +5,7 @@ const API_BASE_URL = 'https://microservicios.telconet.ec/coreUtility/api/operati
 export const fetchTasksData = async (
   params: FilterParams = {},
   page: number = 1,
-  size: number = 200
+  size: number = 10000
 ): Promise<ApiResponse> => {
   const queryParams = new URLSearchParams()
 

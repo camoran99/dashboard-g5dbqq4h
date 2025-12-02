@@ -16,7 +16,7 @@ function Dashboard() {
   const [viewMode, setViewMode] = useState<ViewMode>('both')
   const [totalRecords, setTotalRecords] = useState(0)
 
-  const handleSearch = async (filters: FilterParams, page: number = 1, size: number = 200) => {
+  const handleSearch = async (filters: FilterParams, page: number = 1, size: number = 10000) => {
     setLoading(true)
     setError(null)
 
